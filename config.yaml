@@ -1,0 +1,39 @@
+model:
+  prefer: "yolo"
+  yolo_model: "yolov8n.pt"
+
+occupancy:
+  max_people: 150
+
+roi:
+  polygon:
+    - [0.05, 0.62]
+    - [0.95, 0.62]
+    - [0.95, 0.98]
+    - [0.05, 0.98]
+
+sources:
+  - id: "binibequer"
+    name: "Binibèquer - Talaia (Visiona)"
+    snapshot_url: "https://visiona.conectabalear.com/preview/BNB-CAM1/"
+    notes: "Plano amplio; ROI recorta la parte inferior."
+  - id: "biniancolla"
+    name: "Biniancolla - Rural (Visiona)"
+    snapshot_url: "https://visiona.conectabalear.com/preview/BIN-CAM1/"
+    notes: "Costa sur; ajustar ROI si cambia encuadre."
+  - id: "ciutadella"
+    name: "Ciutadella - Panorámica (Visiona)"
+    snapshot_url: "https://visiona.conectabalear.com/preview/CTT-CAM1/"
+    notes: "Urbana; útil para eventos."
+  - id: "monte_toro"
+    name: "Monte Toro - Panorámica (Visiona)"
+    snapshot_url: "https://visiona.conectabalear.com/preview/MTR-CAM1/"
+    notes: "Panorámica de la isla; no es playa."
+  - id: "son_bou"
+    name: "Son Bou (Windfinder page)"
+    snapshot_url: "https://www.windfinder.com/webcams/son_bou_menorca"
+    notes: "Agregador; el sistema extrae og:image o img."
+  - id: "cala_galdana"
+    name: "Cala Galdana (Windy page)"
+    snapshot_url: "https://www.windy.com/webcams/1517925725"
+    notes: "Agregador; el sistema extrae og:image o img."

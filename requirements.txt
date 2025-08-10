@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+opencv-python
+numpy
+Pillow
+requests
+beautifulsoup4
+ultralytics==8.2.0
